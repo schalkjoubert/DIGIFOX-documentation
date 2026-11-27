@@ -7,6 +7,15 @@ taxonomy:
     post_tag: changelog
 
 ---
+3.0.8 | 2026-10-21
+* Update | Section link still works when this module is listed in the footer only
+* Fix | Video no longer flashes a leftover poster while it loads
+* Feature | The first image in Image/s is shown until the video is ready
+* Feature | Eyebrow above the heading
+
+3.0.6 | 2026-07-30
+* Feature | CTA buttons: Colour (Default/Light/Dark) × Style (Fill/Outline) × Size (Large/Small)
+
 3.0.5 | 2026-07-01
 * Feature | Per-button **Style** and **Colour** for Hero CTAs: fill / outline and default / white / black on button 1 and button 2 (`acf-json/group_669763fe67215.json`, `public/partials/digifox-hero-display.php`)
 * Feature | **Content alignment** setting: left-align hero text and buttons within the site container (`hero_setting_content_align`, `public/partials/digifox-hero-display.php`, `public/css/digifox-hero-public.css`)
