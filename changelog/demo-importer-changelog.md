@@ -4,6 +4,10 @@ taxonomy:
     category: changelog
     post_tag: changelog
 ---
+1.3.34 | 2026-11-28
+* Add | Garden & Landscaping demo (`demos/garden-and-landscaping.json`) — Greenhaven; design, planting and outdoor living
+* Add | Demo images in `demo-assets/garden-and-landscaping`
+
 1.3.33 | 2026-10-25
 * Feature | WooCommerce products travel with a demo (`_products`, `_product_categories`). Images are `shop-01.jpg`, `shop-02.jpg`, and so on. Shop rows store category slugs and are matched to the new categories on load. Nothing is created when WooCommerce is inactive.
 * Update | Skateboarding demo includes the 15 J-One Stunts shop products
