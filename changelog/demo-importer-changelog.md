@@ -4,6 +4,10 @@ taxonomy:
     category: changelog
     post_tag: changelog
 ---
+1.3.35 | 2026-11-29
+* Add | Guesthouse demo (`demos/guesthouse.json`) — Stillwater House; quiet stays, breakfast, and local recommendations
+* Add | Demo images in `demo-assets/guesthouse`
+
 1.3.34 | 2026-11-28
 * Add | Garden & Landscaping demo (`demos/garden-and-landscaping.json`) — Greenhaven; design, planting and outdoor living
 * Add | Demo images in `demo-assets/garden-and-landscaping`
