@@ -8,7 +8,11 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.1.7 | 2026-10-21
+3.0.1.8 | 2026-11-30
+* Fix | Guard `get_review_option_value()` so shared CSS regeneration can run more than once in a request
+
+3.0.1.7 | 2026-11-30
+* Feature | Optional **Initials Fallback** — when enabled, reviewers without a photo show name initials in the same portrait size and shape (`review_setting_initials`)
 * Update | Section link still works when this module is listed in the footer only
 * Feature | Eyebrow above the heading
 
