@@ -7,7 +7,7 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.1.5.11 | 2026-11-30
+3.0.1.5.12 | 2026-11-30
 * Feature | Image Crop includes **16:9** (with Natural, 4:3, and 1:1); fixed ratios still use proportional cover crop and a centred play icon
 * Update | Section link still works when this module is listed in the footer only
 * Fix | Card title stays visible when a video is shown
