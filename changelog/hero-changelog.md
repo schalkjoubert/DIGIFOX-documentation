@@ -7,7 +7,7 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.8 | 2026-11-30
+3.0.9 | 2026-11-30
 * Feature | Optional **Heading Size (Desktop)** and **Heading Size (Mobile)** in pixels; empty keeps the default heading size (`hero_setting_heading_size_desktop`, `hero_setting_heading_size_mobile`)
 * Feature | Optional **Content Max Width** in pixels for Hero text only; empty keeps full-width content; respects Centre and Left alignment (`hero_setting_content_max_width`)
 * Update | Long Hero headings wrap within the content column without horizontal overflow
