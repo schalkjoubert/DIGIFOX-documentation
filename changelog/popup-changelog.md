@@ -8,6 +8,14 @@ taxonomy:
 
 ---
 
+1.0.15 | 2026-11-30
+* Update | Form field explains that the same form ID must not be used in Contact, Subscribe and Popup together (duplicate the form under Forms instead)
+
+1.0.14 | 2026-11-30
+* Feature | Optional **Auto Delay** in seconds for automatic popups; empty or 0 opens immediately; button/link triggers are unchanged (`popup_setting_delay`)
+* Fix | Form field description no longer repeats the Intro helper text
+* Fix | Expire field description explains days until the popup can show again
+
 1.0.13 | 2026-10-20
 * Feature | Eyebrow above the heading
 
