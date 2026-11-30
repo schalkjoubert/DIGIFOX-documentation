@@ -7,7 +7,10 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.8 | 2026-10-21
+3.0.8 | 2026-11-30
+* Feature | Optional **Heading Size (Desktop)** and **Heading Size (Mobile)** in pixels; empty keeps the default heading size (`hero_setting_heading_size_desktop`, `hero_setting_heading_size_mobile`)
+* Feature | Optional **Content Max Width** in pixels for Hero text only; empty keeps full-width content; respects Centre and Left alignment (`hero_setting_content_max_width`)
+* Update | Long Hero headings wrap within the content column without horizontal overflow
 * Update | Section link still works when this module is listed in the footer only
 * Fix | Video no longer flashes a leftover poster while it loads
 * Feature | The first image in Image/s is shown until the video is ready
