@@ -7,6 +7,12 @@ taxonomy:
     post_tag: changelog
 
 ---
+3.0.17 | 2026-11-30
+* Update | Form field explains that the same form ID must not be used in Contact, Subscribe and Popup together (duplicate the form under Forms instead)
+
+3.0.16 | 2026-11-29
+* Feature | **Form** select when Contact Form is Yes — pick any form (defaults to ID 1) for custom client forms (`contact_form_id`, same pattern as Popup)
+
 3.0.15 | 2026-10-21
 * Update | Footer social icons are a quarter smaller
 * Update | Section link still works when this module is listed in the footer only
