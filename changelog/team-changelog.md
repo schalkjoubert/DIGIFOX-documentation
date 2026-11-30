@@ -7,7 +7,7 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.15 | 2026-10-21
+3.0.16 | 2026-11-30
 * Update | Section link still works when this module is listed in the footer only
 * Feature | Eyebrow above the heading
 
