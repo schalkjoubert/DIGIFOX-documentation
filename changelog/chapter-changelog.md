@@ -6,7 +6,7 @@ taxonomy:
     post_tag: changelog
 
 ---
-1.0.3 | 2026-10-23
+1.0.4 | 2026-11-30
 * Feature | Each Chapter row button has the same Style, Colour, and Size options as Services
 
 1.0.2 | 2026-10-21
