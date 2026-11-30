@@ -8,7 +8,8 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.0.9 | 2026-10-21
+3.0.1 | 2026-11-30
+* Feature | Optional **Minimum Height** in pixels — sets a section floor without clipping content; empty keeps auto height (`banner_setting_min_height`)
 * Update | Section link still works when this module is listed in the footer only
 * Feature | Eyebrow above the heading
 
