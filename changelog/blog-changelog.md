@@ -7,7 +7,8 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.12 | 2026-10-21
+3.0.12 | 2026-11-30
+* Feature | Optional **Article Max Width** in pixels for single-post reading area; featured image stays full width; empty keeps current layout (`blog_setting_article_max_width`)
 * Update | Section link still works when this module is listed in the footer only
 * Feature | Eyebrow above the heading
 
