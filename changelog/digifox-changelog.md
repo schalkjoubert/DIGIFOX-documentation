@@ -8,7 +8,25 @@ taxonomy:
 
 ---
 
+3.0.8 | 2026-11-30
+* Feature | Admin warning when Contact, Subscribe and Popup share the same form ID (unsupported duplicate embed); shared field help text
+
+3.0.7 | 2026-11-30
+* Feature | Shared `digifox_regenerate_all_dynamic_css()` rebuilds theme + module `style-dynamic.css` after Demo Importer, Tools, or detected DB/CSS drift
+* Feature | Filesystem CSS manifest under `uploads/digifox/` (baseline on upgrade without changing CSS; verified after successful regen)
+* Feature | Tools → **Regenerate Digifox CSS** for post-migration repair
+* Feature | Queues regen on verified `wpmdb_migration_complete` and `ai1wm_status_import_done` hooks
+* Fix | Setup button colours: never copy brand into alternative; empty or low-contrast alternative falls back to black/white (≥4.5:1); ACF Button colour default is Digifox blue
+
 3.0.6 | 2026-10-23
+* Feature | Blog Settings: optional article max reading width on single posts
+* Feature | Review Settings: optional initials fallback when no photo
+* Feature | Popup Settings: optional Auto Delay in seconds
+* Feature | Banner Settings: optional minimum height
+* Feature | Cinema Image Crop includes a 16:9 option
+* Feature | Hero Settings: optional heading size (desktop/mobile) and content max width fields
+* Fix | Popup Form and Expire field descriptions match what those settings do
+* Feature | Contact and Subscribe can pick an alternative form (defaults remain ID 1 and ID 2)
 * Update | Chapter row buttons have Style, Colour, and Size, matching Services
 * Fix | Header logo shrinks in height as well as width when the menu leaves little room
 * Update | A light line separates the footer menu from the copyright line
