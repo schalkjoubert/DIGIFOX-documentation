@@ -4,6 +4,9 @@ taxonomy:
     category: changelog
     post_tag: changelog
 ---
+1.3.36 | 2026-11-30
+* Update | After Load/Reset, prefer theme `digifox_regenerate_all_dynamic_css()` (Package/Chapter/Membership included); keep legacy fallback for older themes
+
 1.3.35 | 2026-11-29
 * Add | Guesthouse demo (`demos/guesthouse.json`) — Stillwater House; quiet stays, breakfast, and local recommendations
 * Add | Demo images in `demo-assets/guesthouse`
