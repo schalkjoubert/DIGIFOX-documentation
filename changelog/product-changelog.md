@@ -7,7 +7,7 @@ taxonomy:
     post_tag: changelog
 
 ---
-3.0.5.17 | 2026-10-21
+3.0.5.18 | 2026-11-30
 * Update | Section link still works when this module is listed in the footer only
 * Update | Equal card heights apply to every product grid, including Digifox Plus shop rows
 * Feature | Eyebrow above the heading
