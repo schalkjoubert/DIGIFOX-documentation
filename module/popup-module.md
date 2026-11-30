@@ -86,7 +86,7 @@ Control whether the Popup module should display for visitors. Set it to <code>No
 Order of appearance from top to bottom Options include <code>Auto</code>, <code>Button</code>, <code>Both</code>.
 
 **Expire**
-Navigation title for this module.
+Days before the popup can show again after it is closed. Use <code>0</code> to hide it until cookies are cleared.
 
 **Text Colour**
 Sets the text colour value for this popup message.
