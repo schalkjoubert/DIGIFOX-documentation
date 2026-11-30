@@ -18,7 +18,7 @@ You can introduce the section with a main heading, a short line underneath, and 
 
 Choose grid or slider so cards sit in a responsive grid or in a carousel visitors step through, similar to other showcase areas on Digifox sites. Playback opens in a lightbox on top of the page, which keeps people on your site and avoids cluttering the layout.
 
-For each card you can upload a still image as the poster; if you skip it, Cinema uses a thumbnail from the video when the host provides one. Columns, gap, padding, portrait or landscape layout, text alignment, and optional border and background let you tune spacing and look so the block fits your brand. Image crop offers Natural, 4:3, or square—the tighter ratios keep rows neat when you use posters or stills.
+For each card you can upload a still image as the poster; if you skip it, Cinema uses a thumbnail from the video when the host provides one. Columns, gap, padding, portrait or landscape layout, text alignment, and optional border and background let you tune spacing and look so the block fits your brand. Image crop offers Natural, 16:9, 4:3, or square—the fixed ratios keep rows neat when you use posters or stills (16:9 suits video thumbnails).
 
 ### Content Fields
 
