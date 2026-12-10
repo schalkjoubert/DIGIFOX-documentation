@@ -4,6 +4,10 @@ taxonomy:
     category: changelog
     post_tag: changelog
 ---
+1.3.37 | 2026-12-10
+* Add | Captain Paws demo (`demos/captain-paws.json`) — mobile dog grooming parlour
+* Add | Demo images in `demo-assets/captain-paws`
+
 1.3.36 | 2026-11-30
 * Update | After Load/Reset, prefer theme `digifox_regenerate_all_dynamic_css()` (Package/Chapter/Membership included); keep legacy fallback for older themes
 
